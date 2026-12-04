@@ -191,6 +191,7 @@
 <li class="toctree-l2"><a class="reference internal" href="../../git/github/objectives_materials.html">Introduction to GitHub</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../git/collaboration/objectives_materials.html">Collaboration</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../git/pre_commits/objectives_materials.html">Pre-commit hooks</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../git/recommended_hooks/objectives_materials.html">Recommended hooks</a></li>
 </ul>
 </details></li>
 <li class="toctree-l1 current active has-children"><a class="reference internal" href="../index.html">Python: Installation and Execution</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
@@ -589,8 +590,8 @@ rights), and run <code class="docutils literal notranslate"><span class="pre">pi
 <h2>Quiz<a class="headerlink" href="#quiz" title="Link to this heading">#</a></h2>
 <div class="cell tag_remove-input docutils container">
 <div class="cell_output docutils container">
-<div class="output text_html"><div id="DFovYgSUnOid" data-shufflequestions="False" data-shuffleanswers="True" data-preserveresponses="false" data-numquestions="1000000" data-maxwidth="600" style="border-radius: 10px; text-align: left"><style>
-#DFovYgSUnOid {
+<div class="output text_html"><div id="MhzhMeQPAIgB" data-shufflequestions="False" data-shuffleanswers="True" data-preserveresponses="false" data-numquestions="1000000" data-maxwidth="600" style="border-radius: 10px; text-align: left"><style>
+#MhzhMeQPAIgB {
    --jq-multiple-choice-bg: #345995;
    --jq-mc-button-bg: #fafafa;
    --jq-mc-button-border: #e0e0e0e0;
@@ -807,7 +808,7 @@ rights), and run <code class="docutils literal notranslate"><span class="pre">pi
         background-color: var(--jq-correct-color);
     }
 }
-</style></div><script type="application/javascript">var questionsDFovYgSUnOid=[{"question": "Your project's folder contains the following files: pyproject.toml,             exercise_1.py, a folder called data, and a folder called results. Your             shell is currently in the data folder. Which of the following commands             would you use to run the exercise_1.py script?", "type": "many_choice", "answers": [{"answer": "'pixi run python exercise_1.py'", "correct": false, "feedback": "This would work if you were in the folder containing                 exercise_1.py."}, {"answer": "'pixi run python ../exercise_1.py'", "correct": true, "feedback": "This works because ../ moves you up one folder,                     and then you can run the script from there."}, {"answer": "'python ../exercise_1.py'", "correct": false, "feedback": "This may work when you have some Python installed system-                    wide, but it will not pick up the Python executable installed via                     pixi."}, {"answer": "'pixi run python ~/exercise_1.py'", "correct": false, "feedback": "This would only work if your project folder was your home                     folder (hopefully that is not the case!)."}, {"answer": "'cd ..' and then 'pixi run python exercise_1.py'", "correct": true, "feedback": "This works because cd .. moves you up one folder,                     and then you can run the script from there."}]}];
+</style></div><script type="application/javascript">var questionsMhzhMeQPAIgB=[{"question": "Your project's folder contains the following files: pyproject.toml,             exercise_1.py, a folder called data, and a folder called results. Your             shell is currently in the data folder. Which of the following commands             would you use to run the exercise_1.py script?", "type": "many_choice", "answers": [{"answer": "'pixi run python exercise_1.py'", "correct": false, "feedback": "This would work if you were in the folder containing                 exercise_1.py."}, {"answer": "'pixi run python ../exercise_1.py'", "correct": true, "feedback": "This works because ../ moves you up one folder,                     and then you can run the script from there."}, {"answer": "'python ../exercise_1.py'", "correct": false, "feedback": "This may work when you have some Python installed system-                    wide, but it will not pick up the Python executable installed via                     pixi."}, {"answer": "'pixi run python ~/exercise_1.py'", "correct": false, "feedback": "This would only work if your project folder was your home                     folder (hopefully that is not the case!)."}, {"answer": "'cd ..' and then 'pixi run python exercise_1.py'", "correct": true, "feedback": "This works because cd .. moves you up one folder,                     and then you can run the script from there."}]}];
 
 if (typeof Question === 'undefined') {
 // Make a random ID
@@ -1870,8 +1871,8 @@ function make_string(qa, outerqDiv, qDiv, aDiv, id) {
  * Ensures show_questions is called after the container div is in the DOM.
  */
 function try_show() {
-  if (document.getElementById("DFovYgSUnOid")) {
-    show_questions(questionsDFovYgSUnOid, DFovYgSUnOid);
+  if (document.getElementById("MhzhMeQPAIgB")) {
+    show_questions(questionsMhzhMeQPAIgB, MhzhMeQPAIgB);
   } else {
     setTimeout(try_show, 200);
   }

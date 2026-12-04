@@ -191,6 +191,7 @@
 <li class="toctree-l2"><a class="reference internal" href="../github/objectives_materials.html">Introduction to GitHub</a></li>
 <li class="toctree-l2 current active"><a class="current reference internal" href="#">Collaboration</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../pre_commits/objectives_materials.html">Pre-commit hooks</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../recommended_hooks/objectives_materials.html">Recommended hooks</a></li>
 </ul>
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../python_installation_execution/index.html">Python: Installation and Execution</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
@@ -519,23 +520,33 @@
 <h2>Learning Objectives<a class="headerlink" href="#learning-objectives" title="Link to this heading">#</a></h2>
 <p>After working through this topic, you should be able to:</p>
 <ul class="simple">
-<li><p>Use <code class="docutils literal notranslate"><span class="pre">git</span> <span class="pre">pull</span></code> to update your local repository</p></li>
-<li><p>Use <code class="docutils literal notranslate"><span class="pre">git</span> <span class="pre">push</span></code> to upload your changes to the remote repository</p></li>
-<li><p>Verify on the GitHub page that your changes have been uploaded</p></li>
-<li><p>Open a Pull Request on Github</p></li>
+<li><p>Explain the difference between git and a hosting platform like GitHub</p></li>
+<li><p>Start a branch from an up-to-date <code class="docutils literal notranslate"><span class="pre">main</span></code> and push it with <code class="docutils literal notranslate"><span class="pre">git</span> <span class="pre">push</span> <span class="pre">-u</span></code></p></li>
+<li><p>Open a pull request on GitHub</p></li>
+<li><p>Review a pull request and respond to a review</p></li>
+<li><p>Merge a pull request and clean up locally and on GitHub</p></li>
 </ul>
 </section>
 <section id="materials">
 <h2>Materials<a class="headerlink" href="#materials" title="Link to this heading">#</a></h2>
-<p>For this topic we are building on the excellent YouTube playlist by <a class="reference external" href="https://www.youtube.com/&#64;NetNinja">NetNinja</a></p>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/MnUd31TvBoU?si=gexlz2QSQl6Txe2Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<p>Video:</p>
+<iframe
+  src="https://electure.uni-bonn.de/play/2ccc3769-89ef-4a97-87ca-7a41f35b9390"
+  width="640"
+  height="360"
+  frameborder="0"
+  allowfullscreen
+></iframe>
+<p>Download the <a class="reference download internal" download="" href="../../_downloads/ba7cc3f6f8d91d0f9e7da26f3411f601/git-collaboration.pdf"><span class="xref download myst">slides</span></a>.</p>
+<p>The demo repository is
+<a class="reference external" href="https://github.com/OpenSourceEconomics/epp-collaboration-demo">epp-collaboration-demo</a>.</p>
 </section>
 <section id="quiz">
 <h2>Quiz<a class="headerlink" href="#quiz" title="Link to this heading">#</a></h2>
 <div class="cell tag_remove-input docutils container">
 <div class="cell_output docutils container">
-<div class="output text_html"><div id="oiToMrsOWrIt" data-shufflequestions="False" data-shuffleanswers="True" data-preserveresponses="false" data-numquestions="1000000" data-maxwidth="600" style="border-radius: 10px; text-align: left"><style>
-#oiToMrsOWrIt {
+<div class="output text_html"><div id="mwFFDdgstobB" data-shufflequestions="False" data-shuffleanswers="True" data-preserveresponses="false" data-numquestions="1000000" data-maxwidth="600" style="border-radius: 10px; text-align: left"><style>
+#mwFFDdgstobB {
    --jq-multiple-choice-bg: #6f78ffff;
    --jq-mc-button-bg: #fafafa;
    --jq-mc-button-border: #e0e0e0e0;
@@ -752,7 +763,7 @@
         background-color: var(--jq-correct-color);
     }
 }
-</style></div><script type="application/javascript">var questionsoiToMrsOWrIt=[{"question": "What can you do if you have already         opened a pull request but still want to make         changes?", "type": "multiple_choice", "answers": [{"answer": "Open a new pull request", "correct": false, "feedback": "Incorrect."}, {"answer": "Simply push more changes to the                     branch on which you worked", "correct": true, "feedback": "Correct."}, {"answer": "Close the old pull request and                 start over", "correct": false, "feedback": "Incorrect."}]}, {"question": "`git pull` ...", "type": "multiple_choice", "answers": [{"answer": "downloads any changes made to a                 central repository since the last synchronization", "correct": true, "feedback": "Correct."}, {"answer": "creates a new node in the DAG                 representing the revision history", "correct": false, "feedback": "Incorrect."}, {"answer": "stages a file for inclusion in                     the next commit", "correct": false, "feedback": "Incorrect."}, {"answer": "uploads the local commits made since                 the last synchronization with the central repository", "correct": false, "feedback": "Incorrect."}, {"answer": "downloads a repository from a central                 location and checks out the default branch for the                 local working copy", "correct": false, "feedback": "Incorrect."}]}, {"question": "`git push` ...", "type": "multiple_choice", "answers": [{"answer": "downloads any changes made to a central                 repository since the last synchronization", "correct": false, "feedback": "Incorrect."}, {"answer": "creates a new node in the DAG                 representing the revision history", "correct": false, "feedback": "Incorrect."}, {"answer": "stages a file for inclusion in                     the next commit", "correct": false, "feedback": "Incorrect."}, {"answer": "uploads the local commits made                 since the last synchronization with the                 central repository", "correct": true, "feedback": "Correct."}, {"answer": "downloads a repository from a                 central location and checks out the default                 branch for the local working copy", "correct": false, "feedback": "Incorrect."}]}, {"question": "`git clone` ...", "type": "multiple_choice", "answers": [{"answer": "downloads any changes made to a                 central repository since the last synchronization", "correct": false, "feedback": "Incorrect."}, {"answer": "creates a new node in the DAG                 representing the revision history", "correct": false, "feedback": "Incorrect."}, {"answer": "stages a file for inclusion                 in the next commit", "correct": false, "feedback": "Incorrect."}, {"answer": "uploads the local commits made                 since the last synchronization with the                 central repository", "correct": false, "feedback": "Incorrect."}, {"answer": "downloads a repository from a                 central location and checks out the default                 branch for the local working copy", "correct": true, "feedback": "Correct."}]}, {"question": "`git push` ...", "type": "multiple_choice", "answers": [{"answer": "downloads any changes made to a central                 repository since the last synchronization", "correct": false, "feedback": "Incorrect."}, {"answer": "creates a new node in the DAG                 representing the revision history", "correct": false, "feedback": "Incorrect."}, {"answer": "stages a file for inclusion in                     the next commit", "correct": false, "feedback": "Incorrect."}, {"answer": "uploads the local commits made                 since the last synchronization with the                 central repository", "correct": true, "feedback": "Correct."}, {"answer": "downloads a repository from a                 central location and checks out the default                 branch for the local working copy", "correct": false, "feedback": "Incorrect."}]}, {"question": "`git clone` ...", "type": "multiple_choice", "answers": [{"answer": "downloads any changes made to a                 central repository since the last synchronization", "correct": false, "feedback": "Incorrect."}, {"answer": "creates a new node in the DAG                 representing the revision history", "correct": false, "feedback": "Incorrect."}, {"answer": "stages a file for inclusion                 in the next commit", "correct": false, "feedback": "Incorrect."}, {"answer": "uploads the local commits made                 since the last synchronization with the                 central repository", "correct": false, "feedback": "Incorrect."}, {"answer": "downloads a repository from a                 central location and checks out the default                 branch for the local working copy", "correct": true, "feedback": "Correct."}]}];
+</style></div><script type="application/javascript">var questionsmwFFDdgstobB=[{"question": "What can you do if you have already         opened a pull request but still want to make         changes?", "type": "multiple_choice", "answers": [{"answer": "Open a new pull request", "correct": false, "feedback": "Incorrect."}, {"answer": "Simply push more changes to the                     branch on which you worked", "correct": true, "feedback": "Correct."}, {"answer": "Close the old pull request and                 start over", "correct": false, "feedback": "Incorrect."}]}, {"question": "`git pull` ...", "type": "multiple_choice", "answers": [{"answer": "downloads any changes made to a                 central repository since the last synchronization", "correct": true, "feedback": "Correct."}, {"answer": "creates a new node in the DAG                 representing the revision history", "correct": false, "feedback": "Incorrect."}, {"answer": "stages a file for inclusion in                     the next commit", "correct": false, "feedback": "Incorrect."}, {"answer": "uploads the local commits made since                 the last synchronization with the central repository", "correct": false, "feedback": "Incorrect."}, {"answer": "downloads a repository from a central                 location and checks out the default branch for the                 local working copy", "correct": false, "feedback": "Incorrect."}]}, {"question": "`git push` ...", "type": "multiple_choice", "answers": [{"answer": "downloads any changes made to a central                 repository since the last synchronization", "correct": false, "feedback": "Incorrect."}, {"answer": "creates a new node in the DAG                 representing the revision history", "correct": false, "feedback": "Incorrect."}, {"answer": "stages a file for inclusion in                     the next commit", "correct": false, "feedback": "Incorrect."}, {"answer": "uploads the local commits made                 since the last synchronization with the                 central repository", "correct": true, "feedback": "Correct."}, {"answer": "downloads a repository from a                 central location and checks out the default                 branch for the local working copy", "correct": false, "feedback": "Incorrect."}]}, {"question": "`git clone` ...", "type": "multiple_choice", "answers": [{"answer": "downloads any changes made to a                 central repository since the last synchronization", "correct": false, "feedback": "Incorrect."}, {"answer": "creates a new node in the DAG                 representing the revision history", "correct": false, "feedback": "Incorrect."}, {"answer": "stages a file for inclusion                 in the next commit", "correct": false, "feedback": "Incorrect."}, {"answer": "uploads the local commits made                 since the last synchronization with the                 central repository", "correct": false, "feedback": "Incorrect."}, {"answer": "downloads a repository from a                 central location and checks out the default                 branch for the local working copy", "correct": true, "feedback": "Correct."}]}, {"question": "`git push` ...", "type": "multiple_choice", "answers": [{"answer": "downloads any changes made to a central                 repository since the last synchronization", "correct": false, "feedback": "Incorrect."}, {"answer": "creates a new node in the DAG                 representing the revision history", "correct": false, "feedback": "Incorrect."}, {"answer": "stages a file for inclusion in                     the next commit", "correct": false, "feedback": "Incorrect."}, {"answer": "uploads the local commits made                 since the last synchronization with the                 central repository", "correct": true, "feedback": "Correct."}, {"answer": "downloads a repository from a                 central location and checks out the default                 branch for the local working copy", "correct": false, "feedback": "Incorrect."}]}, {"question": "`git clone` ...", "type": "multiple_choice", "answers": [{"answer": "downloads any changes made to a                 central repository since the last synchronization", "correct": false, "feedback": "Incorrect."}, {"answer": "creates a new node in the DAG                 representing the revision history", "correct": false, "feedback": "Incorrect."}, {"answer": "stages a file for inclusion                 in the next commit", "correct": false, "feedback": "Incorrect."}, {"answer": "uploads the local commits made                 since the last synchronization with the                 central repository", "correct": false, "feedback": "Incorrect."}, {"answer": "downloads a repository from a                 central location and checks out the default                 branch for the local working copy", "correct": true, "feedback": "Correct."}]}];
 
 if (typeof Question === 'undefined') {
 // Make a random ID
@@ -1815,8 +1826,8 @@ function make_string(qa, outerqDiv, qDiv, aDiv, id) {
  * Ensures show_questions is called after the container div is in the DOM.
  */
 function try_show() {
-  if (document.getElementById("oiToMrsOWrIt")) {
-    show_questions(questionsoiToMrsOWrIt, oiToMrsOWrIt);
+  if (document.getElementById("mwFFDdgstobB")) {
+    show_questions(questionsmwFFDdgstobB, mwFFDdgstobB);
   } else {
     setTimeout(try_show, 200);
   }
@@ -2184,7 +2195,7 @@ function try_show() {
     <path d="M12 0c6.623 0 12 5.377 12 12s-5.377 12-12 12-12-5.377-12-12 5.377-12 12-12zm0 1c6.071 0 11 4.929 11 11s-4.929 11-11 11-11-4.929-11-11 4.929-11 11-11zm0 10.293l5.293-5.293.707.707-5.293 5.293 5.293 5.293-.707.707-5.293-5.293-5.293 5.293-.707-.707 5.293-5.293-5.293-5.293.707-.707 5.293 5.293z"/>
   </symbol>
 </svg>
-</div><div class="output text_html"><div style="height:40px"></div><div class="flip-container" id="CmPKWNKWxWbw" data-topics='[]' data-known-widgets='true' data-local-storage='false' tabindex="0" style="outline:none;"></div><div style="height:40px"></div><div class="next" id="CmPKWNKWxWbw-next" onclick="window.checkFlip('CmPKWNKWxWbw')"> </div> <div style="height:40px"></div></div><script type="application/javascript">/*!
+</div><div class="output text_html"><div style="height:40px"></div><div class="flip-container" id="MeKlTFBBAXKr" data-topics='[]' data-known-widgets='true' data-local-storage='false' tabindex="0" style="outline:none;"></div><div style="height:40px"></div><div class="next" id="MeKlTFBBAXKr-next" onclick="window.checkFlip('MeKlTFBBAXKr')"> </div> <div style="height:40px"></div></div><script type="application/javascript">/*!
  * swiped-events.js - v1.1.4
  * Pure JavaScript swipe events
  * https://github.com/john-doherty/swiped-events
@@ -2980,7 +2991,7 @@ window.setTopics = function(idOrElem, topics) {
 
 (function() {
     var observer = new MutationObserver(function(mutations, obs) {
-        var el = document.getElementById("CmPKWNKWxWbw");
+        var el = document.getElementById("MeKlTFBBAXKr");
         if (el) {
             el.dataset.url = "";
             el.dataset.cards = JSON.stringify([{"name": "Intro", "front": "What are the typical steps for         creating a new feature branch?", "back": "Let's go through them step by step         (click on next in the bottom right).", "seqNum": 0}, {"name": "git checkout main", "front": "git checkout main", "back": "This command switches to the main branch.         We need to switch to the main branch and update it         before creating a new branch, to make sure that         we start working from the latest version         of the code.", "seqNum": 1}, {"name": "git pull", "front": "git pull", "back": "This command pulls the latest changes         from the remote repository.", "seqNum": 2}, {"name": "git checkout -b feature_branch", "front": "git checkout -b feature_branch", "back": "This command creates a new branch called         feature_branch and switches to it.", "seqNum": 3}]);
@@ -2992,7 +3003,7 @@ window.setTopics = function(idOrElem, topics) {
             el.dataset.shuffleCards = false;
             el.dataset.title = "";
             el.dataset.subject = "";
-            createCards("CmPKWNKWxWbw");
+            createCards("MeKlTFBBAXKr");
             obs.disconnect();
         }
     });
